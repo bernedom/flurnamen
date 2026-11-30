@@ -183,7 +183,7 @@ Ob der Waldwiesen
 Chromen - Verchromen
 Vesuv
 Gsang
-Läbchüechli
+Läbchüechli - Samichlaus
 Brotchorb
 
 Sägitaler see -> kryophil
