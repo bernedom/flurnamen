@@ -82,7 +82,6 @@ Rosenkranz
 Chläber
 Tintenacker
 Schneckenberg
-Unghür
 Chlapf
 Figürli 
 Hinter Chessel
@@ -91,7 +90,6 @@ Chräien
 Vorder / Hinder Tiergarten
 Mälchsetzi
 Fickter
-Scheffloch - Eine Mischung aus Scheff und Arschloch ist das...
 bei den seelenen - Bei den seelen allerseelen oder so
 Chüngeler 
 Chüngeliinsel
@@ -123,7 +121,6 @@ im lätze hängst - rächt hängst - Beim zureigen der Pferde muss man aufpasen,
 goldgruoben
 Schwefel
 Schwefelbergbad
-Bim Tram
 Bös - Schwingfest
 Malzeche - Ab und zu mal zeche
 Wursthüsli
@@ -183,8 +180,8 @@ Ob der Waldwiesen
 Chromen - Verchromen
 Vesuv
 Gsang
-Läbchüechli - Samichlaus
 Brotchorb
+Tannenbaum
 
 Sägitaler see -> kryophil
 https://www.srf.ch/radio-srf-virus/aktuell-die-15-besten-kraftausdruecke-uf-schwiizerduetsch
