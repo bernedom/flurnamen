@@ -168,7 +168,6 @@ eiter
 regenloch
 schissplanggen
 Chatzenschwanz
-Wintermies
 Wandtafel
 isenbart
 hasebrune
